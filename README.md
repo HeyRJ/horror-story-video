@@ -6,6 +6,8 @@
 
 ## [⬇️ Download the free file](https://github.com/HeyRJ/horror-story-video/raw/main/horror-story-video.zip)
 
+▶️ **Watch how it works (3 minutes, Hinglish, subtitles in English and Hindi):** https://youtu.be/esD_n38inok
+
 It is one small ZIP file (about 0.5 MB). **Don't open it and don't unzip it.** Just keep it as it is.
 
 ---
